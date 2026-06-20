@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <nav class="navBar">
+        <div class="statusBar">
+          <h1 id="Head">Task Manager</h1>
+        </div>
+
+        <div class="theme">
+          <i class="ri-sun-line"></i>
+        </div>
+        <!-- <i class="ri-sun-fill"></i> -->
+      </nav>
+      <div class="navText">
+        <p class="total">Total: 0</p>
+        <p class="totalComplete">Completed: 0</p>
+        <p class="pending">Pending: 0</p>
+        <button id="addTask"><i class="ri-add-line"></i>Add new Task</button>
+      </div>
+      
+      <div class="card"></div>
+    </main>
+    <div class="formBox">
+      <form>
+        <h3>Add your task below</h3>
+        <div class="close">
+          <h3>x</h3>
+        </div>
+        <input type="text" placeholder="Enter Task Title" />
+        <select>
+          <option value="">Select Task Category</option>
+          <option value="JS Task">Complete JavaScript DOM assignment</option>
+          <option value="DBMS Task">
+            Study Database Management System (DBMS)
+          </option>
+          <option value="C-programming">
+            Build C-based banking system project
+          </option>
+          <option value="DSA">
+            Practice Data Structures and Algorithms (DSA) problems
+          </option>
+          <option value="HTML">Revise HTML forms and input elements</option>
+        </select>
+        <input type="date" placeholder="Enter Last Date" />
+        <button class="create">Create</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
